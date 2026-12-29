@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            const match = location.pathname.match(
+                /* regexp= */ /^\/([^\/]*)\//
+            )
+
+            let pathname_root;
+
+            if (match) {
+                const match_as_array = [...match];
+
+                pathname_root = "/"
+                    + match_as_array[1]
+                    + "/"
+                ;
+            }
+
+            else {
+                pathname_root = "/";
+            }
+
+            const base_html = "<base href='"
+                + pathname_root
+                + "'/>"
+            ;
+
+            document.head.innerHTML = base_html + document.head.innerHTML;
+        </script>
+        <meta charset="utf-8"
+        />
+        <title>
+            Page not found
+        </title>
+        <link href="client/css/_sitewide.css"
+            rel="stylesheet"
+            type="text/css"
+        />
+        <link href="client/css/404.css"
+            rel="stylesheet"
+            type="text/css"
+        />
+    </head>
+    <body class="overview">
+        <script src="client/scripts/views/404.js"
+            type="module"
+        ></script>
+    </body>
+</html>

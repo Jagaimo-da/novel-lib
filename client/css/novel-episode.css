@@ -1,0 +1,494 @@
+/* https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Organizing */
+
+/* || GENERAL STYLES */
+/* def: styles which will generally apply unless you do something special with that element */
+/* examples:
+    - body
+    - p
+    - h1, h2, h3, h4, h5
+    - ul and ol
+    - The table properties
+    - Links
+*/
+
+/* quick comment to remove dotted border
+* {
+    border: 1px dotted white;
+}
+*/
+
+body,
+nav,
+aside {
+    display: block;
+}
+
+body {
+    overflow-wrap: break-word;
+    text-rendering: optimizeLegibility;
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: var(--secondary-base);
+}
+
+svg:not(:root) {
+    overflow: hidden;
+}
+
+/* || UTILITIES */
+/* def: styling choices you know you will want to apply to lots of different elements */
+/* examples:
+    - a class that removes the default list style for lists we're going to display as flex items or in some other way
+*/
+
+.transitionAside {
+    transition-duration: .3s;
+    transition-timing-function: cubic-bezier(.23,1,.32,1);
+}
+
+.workInfo.--showAside,
+.contentHeader__logo.--showAside {
+    @media screen and (max-width: 700px) {
+        visibility: hidden;
+    }
+}
+
+/* || CONTENT HEADER */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+
+.contentHeader {
+    left: 0;
+    height: 50px;
+    line-height: 50px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    z-index: 10000;
+    box-sizing: border-box;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+    transition-property: top, width, padding-right;
+    top: 0;
+    position: fixed;
+    background-color: var(--primary-base);
+}
+
+.contentHeader.--showAside {
+    width: calc(100% - 330px);
+    top: 0 !important;
+}
+
+.workInfo {
+    width: calc(50% - 60px);
+    display: flex;
+    align-items: center;
+}
+
+.workInfo__closeButton {
+    display: inline-block;
+    width: 51px;
+    height: 50px;
+    margin: 0;
+    padding: 0;
+}
+.workInfo__closeButton::after {
+    display: inline-block;
+    content: '';
+    position: relative;
+    top: 7px;
+    left: 0;
+    height: calc(100% - 28px);
+    width: 0;
+    border-left: 1px solid var(--primary-lightHighlighted);
+    padding: 0;
+}
+
+.workInfo__closeButtonGraphic {
+    fill: var(--secondary-base);
+    vertical-align: top;
+    width: 50px;
+    height: 50px;
+    max-height: 50px;
+}
+
+.contentHeader__logo {
+    width: 120px;
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+    font-style: italic;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.tools {
+    width: calc(50% - 60px);
+    display: flex;
+    justify-content: flex-end;
+}
+
+.tools__graphic {
+    width: 32px;
+    height: 32px;
+    vertical-align: top;
+    max-height: 50px;
+    fill: var(--accent-base);
+    background: var(--primary-base);
+}
+
+/* || CONTENT MAIN */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+
+.contentMain {
+    transition-property: margin;
+    min-width: 584px;
+    margin: 50px 0 0 0;
+}
+
+.contentMain.--showAside {
+    margin: 50px 330px 0 0;
+}
+
+/* || POLE LINKS */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+.episodePreview {
+    background: var(--primary-light);
+    display: block;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+.episodePreview:hover {
+    background: var(--primary-lightHighlighted);
+}
+.episodePreview.--prev {
+    padding: 13px 10px;
+    line-height: 1.3;
+    font-size: .9em;
+}
+.episodePreview.--next {
+    padding: 30px;
+    line-height: 1.4;
+}
+.episodePreview.--hide {
+    display: none;
+}
+
+.episodePreview__item.--prev {
+    vertical-align: top;
+    display: inline-block;
+}
+.episodePreview__item.--next {
+    display: block;
+    max-width: 608px;
+    margin: 0 auto;
+}
+
+.episodePreview__item.--dash {
+    width: 2em;
+    height: 1em;
+    overflow: hidden;
+    text-indent: -5em;
+    position: relative;
+    margin: 0 .3em 0 .25em;
+}
+.episodePreview__item.--dash::before {
+    content: '';
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 0;
+    border-top: 1px solid var(--secondary-dark) !important;
+}
+
+.episodePreview__item.--arrowGraphic {
+    width: 38px;
+    height: 38px;
+    margin: 1em auto 0;
+    fill: var(--accent-base);
+}
+
+.episodePreview__item.--episodeTitle {
+    color: var(--secondary-base);
+    word-break: break-all;
+}
+.episodePreview__item.--episodeTitle.--prev {
+    overflow: hidden;
+    max-width: calc(100% - 150px);
+    text-align: left;
+}
+.episodePreview__item.--episodeTitle.--next {
+    font-size: 1.5em;
+}
+
+.episodePreview__relation {
+    color: var(--secondary-dark) !important;
+}
+.episodePreview__relation.--next {
+    margin: 0 auto 1em;
+}
+
+/* || EPISODE ADJACENT */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+
+.episodeCurrent__adjacentNav {
+    justify-content: center;
+    margin: 20px 0 20px 0;
+    display: flex;
+    padding: 0;
+}
+
+.adjacentNav__link {
+    color: var(--accent-base);
+}
+.adjacentNav__link:not(:last-child) {
+    padding-right: 10px;
+    border-right: 1px solid var(--primary-lightHighlighted);
+}
+.adjacentNav__link:not(:first-child) {
+    padding-left: 10px;
+}
+.adjacentNav__link:hover {
+    color: var(--accent-baseHighlighted);
+}
+.adjacentNav__link.--prev::before {
+    margin-right: 5px;
+    content: "<";
+}
+.adjacentNav__link.--next::after {
+    margin-right: 5px;
+    content: ">";
+}
+
+/* || EPISODE CURRENT */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+
+.episodeCurrent {
+    margin: 0;
+    padding: 0 20px;
+    max-width: 665px;
+    margin: 0 auto;
+}
+
+.episodeCurrent__header { /* episodeHeader */
+    background-color: var(--primary-light);
+    margin: 1em 0 0 0;
+    padding: 1em 3em;
+    font-size: 16px;
+}
+.episodeHeader__item.--novelAuthor {
+    color: var(--secondary-dark);
+}
+.episodeHeader__item.--novelAuthor::before {
+    content: " | Author: ";
+    color: var(--secondary-dark);
+}
+.episodeHeader__item.--chapterTitle {
+    color: var(--secondary-dark);
+    display: block;
+}
+.episodeHeader__item.--chapterTitle::before {
+    /* https://stackoverflow.com/a/10934138 */
+    content:"\a";
+    white-space: pre;
+}
+.episodeHeader__item.--chapterTitle.--empty,
+.episodeHeader__item.--chapterTitle.--empty::before {
+    display: none
+}
+
+.episodeCurrent__indexNumber {
+    margin-bottom: 10px;
+    text-align: right;
+    color: var(--secondary-dark);
+}
+
+.episodeCurrent__episodeTitle {
+    display: block;
+    overflow: hidden;
+    margin: 2rem auto 60px;
+    color: var(--secondary-base);
+    font-size: 1.75em;
+    line-height: 1.3em;
+    font-weight: 400;
+    text-align: center;
+}
+
+.episodeCurrent__linePartHolder.--preface {
+    border-bottom: 1px solid var(--primary-lightHighlighted);
+    margin: 0 0 2em 0;
+    padding: 0 0 2em 0;
+}
+.episodeCurrent__linePartHolder.--preface.--empty {
+    display: none;
+}
+
+.episodeCurrent__linePartHolder.--honbun {
+    border-bottom: 1px solid var(--primary-lightHighlighted);
+    margin: 0 0 2em 0;
+    padding: 0 0 2em 0;
+}
+
+.episodeCurrent__linePartHolder.--afterword {
+    border-bottom: 1px solid var(--primary-lightHighlighted);
+    margin: 0 0 2em 0;
+    padding: 0 0 2em 0;
+}
+.episodeCurrent__linePartHolder.--afterword.--empty {
+    display: none;
+}
+
+.linePartHolder__linePart.--ep-pg {
+    margin: 0;
+    padding: 0;
+    text-indent: 1em;
+    font-size: 18.4px !important;
+}
+
+.linePart-ep-pg__speakerName {
+    color: var(--secondary-dark);
+}
+
+.linePart-ep-pg__noteTrigger::after {
+    content: "note";
+    font-size: x-small;
+    vertical-align: super;
+    color: var(--secondary-dark);
+}
+
+.linePartHolder__linePart.--tlNote {
+    display: grid; 
+    grid-template-rows: 1fr;
+    transition: 250ms grid-template-rows ease;
+}
+.linePartHolder__linePart.--tlNote.--hidden {
+    grid-template-rows: 0fr;
+}
+
+.linePart-tlNote__contentHolder {
+    overflow: hidden;
+}
+
+.linePart-tlNote__content {
+    background-color: var(--primary-light);
+    padding: 1em 2em;
+    margin: 0.5em;
+}
+
+.linePart-tlNote__content > p {
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+/* || CONTENT ASIDE */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+
+.contentAside {
+    background-color: var(--primary-light);
+    position: fixed;
+    top: 0;
+    right: -330px;
+    width: 330px;
+    height: 100%;
+    overflow: scroll;
+    transition-property: right;
+}
+.contentAside.--showAside {
+    right: 0;
+}
+
+.quickOverview {
+    display: block;
+    padding: 15px;
+}
+
+/* || TABLE OF CONTENTS */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+.toc {
+    padding: 0 16px 0 32px;
+}
+
+.toc__episodeCount {
+    padding: 0 15px .25em;
+    border-bottom: 1px solid var(--primary-lightHighlighted);
+}
+
+.toc__episodes {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.toc__li.--episode {
+    margin: 0 0 0 16px;
+    border-bottom: 1px solid var(--primary-lightHighlighted);
+    padding: 1px 0;
+}
+.toc__li.--chapter {
+    background: var(--primary-lightHighlighted);
+    color: var(--secondary-dark);
+    margin: 16px 0 0 0;
+    font-size: 1em;
+    border-top: 1px solid var(--secondary-dark); /* not standardized to --primary-lightHighlighted since background is already --primary-lightHighlighted */
+    text-align: center;
+    letter-spacing: .5px;
+    padding: 24px 16px 8px;
+    box-sizing: border-box;
+    line-height: 1.2;
+}
+
+.toc__a {
+    display: block;
+    padding: 1em 1em 1em 0;
+}
+.toc__a.--currentlyReading::before {
+    display: inline-block;
+    content: '';
+    width: 8px;
+    height: 8px;
+    position: relative;
+    top: 50%;
+    left: 0;
+    margin: 0;
+    border-radius: 50%;
+    background: var(--accent-base);
+}
+
+/* block breakdown
+    - contentHeader
+        - episodeInfo
+            - (e) closeButton
+            - infoCrumbs
+                - (e) novelTitle
+                - (e) episodeTitle
+        - logo
+            - (e) heading
+        - tools
+            - (e) settings-btn
+            - (e) aside-btn
+    - contentMain
+        - previousEpisode
+        - currentEpisode
+            - episodeTitle
+            - preface
+            - honbun
+            - afterword
+        - nextEpisode
+    - contentAside
+        - quickOverview
+            - (e) novelTitle
+            - (e) author
+            - (e) rawEpisodeSourceLink
+        - toc
+            - (e) episodeCount
+            - (e) episodes
+
+*/

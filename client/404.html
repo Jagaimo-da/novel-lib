@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Redirecting</title>
+        <base href="./"
+        />
+    </head>
+    <body style="background-color: black;">
+        <script>
+            const url = new URL(
+                /* url= */ decodeURI(
+                    /* encodedURI= */ window.location.href
+                )
+            );
+
+            console.log(url);
+
+            url.searchParams.append(
+                /* name= */ "routeThis",
+                /* value= */ url.pathname
+            );
+
+            const url__pathname_split = url.pathname.split(
+                /* separator= */ "/"
+            );
+
+            const url__pathname_root_split = url__pathname_split.slice(
+                /* start?= */ 0,
+                /* end?= */ 2
+            );
+
+            const url__pathname_404true = [
+                ...url__pathname_root_split,
+                "client",
+                "404-true.html"
+            ].join(
+                /* separator?= */ "/"
+            );
+
+            const url__pathname_404true_decoded = decodeURIComponent(
+                /* encodedURIComponent= */ url__pathname_404true
+            );
+
+            const url__search_decoded = decodeURIComponent(
+                /* encodedURIComponent= */ url.search
+            );
+
+            const url__hash_decoded = decodeURIComponent(
+                /* encodedURIComponent= */ url.hash
+            );
+
+            const f04_true_URL = new URL(
+                /* url= */ window.location.href
+            );
+
+            f04_true_URL.pathname = url__pathname_404true_decoded;
+
+            f04_true_URL.search = url__search_decoded;
+
+            f04_true_URL.hash = url__hash_decoded;
+
+            window.location.assign(
+                /* url= */ f04_true_URL
+            );
+        </script>
+    </body>
+</html>

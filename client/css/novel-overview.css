@@ -1,0 +1,229 @@
+/* https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Organizing */
+
+/* || GENERAL STYLES */
+/* def: styles which will generally apply unless you do something special with that element */
+/* examples:
+    - body
+    - p
+    - h1, h2, h3, h4, h5
+    - ul and ol
+    - The table properties
+    - Links
+*/
+
+* {
+    /* https://stackoverflow.com/a/62506908 */
+    scroll-behavior: smooth;
+}
+
+/* removing default margins, borders and paddings */
+body,
+button,
+ul,
+li {
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+
+/* default colors */
+button,
+ul {
+    color: var(--secondary-base);
+    background-color: var(--primary-base);
+}
+
+body {
+    text-rendering: optimizeLegibility;
+    font-size: 14px;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+body.--js-unfinished {
+    display: none;
+}
+
+/* || UTILITIES */
+/* def: styling choices you know you will want to apply to lots of different elements */
+/* examples:
+    - a class that removes the default list style for lists we're going to display as flex items or in some other way
+*/
+
+.no-bullets {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* || OVERVIEW */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+
+.overview {
+    display: flex;
+    overflow-y: scroll;
+    margin: 0 32px;
+    padding: 0;
+}
+
+
+/* || OVERVIEW HEADER */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+
+.overviewHeader {
+    display: flex;
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10000;
+    
+    box-sizing: border-box;
+    height: 50px;
+    width: 100%;
+    
+    border-bottom: 1px solid var(--primary-lightHighlighted);
+
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+
+    line-height: 50px;
+
+    transition-property: top, width, padding-right;
+    
+    background-color: var(--primary-base);
+}
+
+.overviewHeader__logo {
+    width: 120px;
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+    font-style: italic;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/* || OVERVIEW MAIN */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+
+.overviewMain {
+    display: block;
+
+    margin: 50px 0 0 0;
+    padding: 64px 32px 0 32px;
+    
+    width: 60%;
+    max-width: calc(100% - 200px);
+    flex: 1 1 auto;
+}
+
+.overviewMain__colorBar {
+    width: 40px;
+    height: 10px;
+    margin: 0 0 16px 0;
+}
+
+.front__novelTitle {
+    font-size: 35px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.front__novelAuthor {
+    margin: 6px 0 0 0;
+}
+
+.back__possibleTabs {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    position: sticky;
+    top: 50px;
+    height: 3em;
+    border-bottom: 1px solid var(--primary-light);
+    margin: 0 0 40px 0;
+}
+
+.possibleTabs__li {
+    display: inline-block;
+    height: 100%;
+    flex: 0 0 auto;
+    padding: 1em 3em 1em 0;
+}
+
+.possibleTabs__btn {
+    color: var(--secondary-base);
+    cursor: pointer;
+    border-bottom: 5px solid transparent;
+    font-weight: 700;
+    font-size: 18px;
+}
+.possibleTabs__btn:hover {
+    border-bottom-color: var(--accent-baseHighlighted);
+}
+.possibleTabs__btn.--selected {
+    border-bottom-color: var(--accent-base);
+}
+.possibleTabs__btn.--selected:hover {
+    border-bottom-color: var(--accent-base);
+}
+
+.tabContent__tagline {
+    text-align: center;
+    margin: 0 auto;
+    width: 432px;
+}
+
+.tabContent__synopsis {
+    margin: 32px 0 0 0;
+}
+
+
+/* || OVERVIEW ASIDE */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+.overviewAside {
+    display: inline-block;
+
+    position: sticky;
+    top: 50px;
+    right: 0;
+
+    box-sizing: border-box;
+    margin: 50px 0 0 0;
+    border-left: 1px solid var(--primary-lightHighlighted);
+    padding: 0;
+
+    width: 439px;
+    min-width: 200px;
+    height: calc(100vh - 50px);
+    
+    overflow-y: scroll;
+}
+
+.overviewAside__item {
+    margin: 0 16px 0 32px;
+}
+
+.overviewAside__item.--header {
+    color: var(--secondary-dark);
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.overviewAside__item.--toggleChapters {
+    box-sizing: border-box;
+    margin-top: 0;
+    margin-bottom: 16px;
+    background-color: var(--primary-light);
+    padding: 1em;
+    border-radius: 8px;
+}
+
+.overviewAside__item.--toc {
+    display: block;
+    padding: 0;
+    list-style-type: none;
+}

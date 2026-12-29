@@ -1,0 +1,172 @@
+/* https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Organizing */
+
+/* || GENERAL STYLES */
+/* def: styles which will generally apply unless you do something special with that element */
+/* examples:
+    - body
+    - p
+    - h1, h2, h3, h4, h5
+    - ul and ol
+    - The table properties
+    - Links
+*/
+
+/*
+body {
+    display: block;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    display: block;
+}
+
+
+
+blockquote {
+    display: block;
+}
+*/
+
+/* || UTILITIES */
+/* def: styling choices you know you will want to apply to lots of different elements */
+/* examples:
+    - a class that removes the default list style for lists we're going to display as flex items or in some other way
+*/
+
+/*
+.no-bullets {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+*/
+
+/* || ??? */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+
+/*
+.product-listing {
+    display: block;
+}
+
+.product-box {
+    display: block;
+}
+*/
+
+/* || BOOKCASE__NOVELLIST */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */
+
+.bookcase {
+    background-color: var(--primary-light);
+}
+
+.bookcase__header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background-color: var(--primary-base);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.bookcase__novelList {
+    margin: 50px auto 0 auto;
+    width: 1048px;
+    padding: 0 3em;
+    background-color: var(--primary-base);
+}
+
+.novelList__novel {
+    display: flex;
+    border-bottom: 1px solid var(--secondary-base);
+    padding: 16px 0;
+    align-items: normal;
+    justify-content: normal;
+    gap: 20px;
+    flex-direction: row;
+}
+
+.novel__colorBarHolder {
+    line-height: 1.0;
+    flex-grow: 0;
+    /*
+    min-width: 0;
+    text-align: right;
+    */
+}
+
+.novel__colorBar {
+    display: inline-block;
+    width: 30px;
+    height: 7px;
+}
+
+.novel__info {
+    padding: 0 50px 0 0;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.novel__tagline {
+    margin: 1em 0;
+}
+
+.novel__titleAndAuthor {
+    text-align: left;
+    font-size: 18px;
+    margin: 0;
+    line-height: 1.3;
+}
+
+.titleAndAuthor__item {
+    text-decoration: none;
+    background-color: transparent;
+}
+
+.titleAndAuthor__item:not(:last-child)::after {
+    content: " | ";
+    color: var(--secondary-dark);
+    font-weight: 400;
+}
+
+.titleAndAuthor__item.--title {
+    color: var(--secondary-base);
+    cursor: pointer;
+}
+
+.titleAndAuthor__item.--author {
+    color: var(--secondary-dark);
+    font-weight: 400;
+}
+
+.novel__synopsis {
+    margin: 8px 0 0 0;
+    font-size: 12.6px;
+    line-height: 1.5;
+    color: var(--secondary-dark);
+}
+
+.novel__synopsis p {
+    padding: 0;
+    margin: 0;
+    
+    /*
+    display: inline;
+    white-space: pre-line;
+    */
+}
+
+.novel__additionalInfo {
+    background-color: var(--primary-light);
+    color: var(--secondary-dark);
+    margin: 1em 0 0 0;
+    padding: 1em 2em;
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"
+        />
+        <title>
+            Novel Overview
+        </title>
+        <base href="./"
+        />
+        <link href="css/_sitewide.css"
+            rel="stylesheet"
+            type="text/css"
+        />
+        <link href="css/novel-overview.css"
+            rel="stylesheet"
+            type="text/css"
+        />
+        <link href="css/toc.css"
+            rel="stylesheet"
+            type="text/css"
+        />
+    </head>
+    <body class="overview --js-unfinished">
+        <header class="overviewHeader">
+            <span class="overviewHeader__logo">
+                Jagaimo-da!
+            </span>
+        </header>
+        <main class="overviewMain">
+            <div class="overviewMain__colorBar"
+                style="background-color: transparent;"
+            ></div>
+            <hgroup class="overviewMain__front front">
+                <h1 class="front__novelTitle"
+                ></h1>
+                <p class="front__novelAuthor"
+                ></p>
+            </hgroup>
+            <section class="overviewMain__back back">
+                <ul class="back__possibleTabs possibleTabs">
+                    <li class="possibleTabs__li">
+                        <button class="possibleTabs__btn">
+                            Synopsis
+                        </button>
+                    </li>
+                </ul>
+                <article class="back__tabContent tabContent">
+                    <h3 class="tabContent__tagline"
+                    ></h3>
+                    <div class="tabContent__synopsis synopsis"
+                    ></div>
+                </article>
+            </section>
+        </main>
+        <aside class="overviewAside">
+            <h6 class="overviewAside__item --header">
+                Table of Contents
+            </h6>
+            <button class="overviewAside__item --toggleChapters">
+                toggle all chapters
+            </button>
+            <ol class="overviewAside__item --toc toc"
+            ></ol>
+        </aside>
+        <script src="scripts/views/novel-overview.js"
+            type="module"
+        ></script>
+    </body>
+</html>

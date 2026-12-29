@@ -1,0 +1,82 @@
+<template class="template --chapter">
+    <li class="toc__item --chapter"
+        chapter=""
+    >
+        <span class="toc__itemContentWrapper">
+            <button class="toc__chapterBtn">
+                <svg class="chapterBtn__graphic"
+                    fill="none"
+                    width="140"
+                    height="140"
+                    viewBox="0 0 140 140"
+                >
+                    <path d="m4.14526 38.8624 63.69024 63.6876 64.5495-64.55"
+                        stroke="currentColor"
+                        stroke-miterlimit="10"
+                        stroke-width="8.4"
+                    />
+                </svg>
+                <span class="chapterBtn__chapterTitle"
+                ><!--Characters in the Story--></span>
+                <span class="chapterBtn__episodesInChapter"
+                ><!--1 ep--></span>
+            </button>
+        </span>
+    </li>
+</template>
+<template class="template --episode">
+    <li class="toc__item --episode"
+        parentChapter=""
+    >
+        <span class="toc__itemContentWrapper">
+            <a class="toc__episodeLink">
+                <div class="episodeLink__episodeTitle"
+                ><!--potato--></div>
+                <div class="episodeLink__episodeTime"
+                ><!--Translated 23 Jan 2025--></div>
+            </a>
+        </span>
+    </li>
+</template>
+<template class="template --divider">
+    <li class="toc__item --divider"
+        chapter=""
+    >
+        <span class="toc__itemContentWrapper">
+            <h3 class="toc__chapterDivider"
+            ></h3>
+        </span>
+    </li>
+</template>
+<template class="template --buoy">
+    <li class="toc__item --buoy"
+        parentChapter="Chapter 1, First Part: An Overly Helpful Boy, and a Cool Girl"
+    >
+        <span class="toc__itemContentWrapper">
+            <button class="toc__buoyBtn"
+                buoyChapter="Chapter 1, First Part: An Overly Helpful Boy, and a Cool Girl"
+            >
+                <svg class="buoyBtn__graphic"
+                    width="138"
+                    height="140"
+                    viewBox="0 0 138 140"
+                    fill="none"
+                >
+                    <path d="M134 116L69 51L4 116"
+                        stroke="currentColor"
+                        stroke-width="11"
+                    />
+                    <line y1="24.5"
+                        x2="138"
+                        y2="24.5"
+                        stroke="currentColor"
+                        stroke-width="11"
+                    />
+                </svg>
+                <span>
+                    Return to Chapter Start
+                </span>
+            </button>
+        </span>
+    </li>
+</template>

@@ -1,0 +1,38 @@
+/* https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Organizing */
+
+/* || SITEWIDE */
+/* def: add everything that is used sitewide */
+/* examples:
+    - basic page layout
+    - the header
+    - navigation styling
+*/
+:root {
+    --primary-base: #1f1f1f;
+    --primary-light: #3c3c3c;
+    --primary-lightHighlighted: #5a5a5a;
+
+    --secondary-base: #cccccc;
+    --secondary-dark: #9d9d9d;
+
+    --accent-base: #026ec1;
+    --accent-baseHighlighted: #f03;
+}
+
+body {
+    color: var(--secondary-base);
+    background-color: var(--primary-base);
+    margin: 0;
+    padding: 0;
+}
+
+.list-reset {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.heading-reset {
+    font-weight: normal;
+    font-style: normal;
+}

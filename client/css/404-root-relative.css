@@ -1,0 +1,27 @@
+/* https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Organizing */
+
+/* || GENERAL STYLES */
+/* def: styles which will generally apply unless you do something special with that element */
+/* examples:
+    - body
+    - p
+    - h1, h2, h3, h4, h5
+    - ul and ol
+    - The table properties
+    - Links
+*/
+
+/*
+body {
+
+}
+*/
+
+/* || UTILITIES */
+/* def: styling choices you know you will want to apply to lots of different elements */
+/* examples:
+    - a class that removes the default list style for lists we're going to display as flex items or in some other way
+*/
+
+/* || ??? */
+/* def: CSS for specific things, broken down by the context, page, or even component in which they are used */

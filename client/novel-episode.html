@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"
+        />
+        <title>
+            NovelTitle - EpisodeTitle
+        </title>
+        <base href="./"
+        />
+        <link href="css/_sitewide.css"
+            rel="stylesheet"
+            type="text/css"
+        />
+        <link href="css/novel-episode.css"
+            rel="stylesheet"
+            type="text/css"
+        />
+        <link href="css/toc.css"
+            rel="stylesheet"
+            type="text/css"
+        />
+    </head>
+    <body class="content">
+        <header class="contentHeader transitionAside"
+            asideAffected
+        >
+            <nav class="workInfo"
+                asideAffected
+            >
+                <a class="workInfo__closeButton"
+                    href=""
+                >
+                    <svg class="workInfo__closeButtonGraphic"
+                        width="1000"
+                        height="1000"
+                        viewbox="0 0 1000 1000"
+                    >
+                        <polygon points="640 379.8 620.2 360 500 480.2 379.8 360 360 379.8 480.2 500 360 620.2 379.8 640 500 520 620.2 640 640 620.2 519.8 500 640 379.8"
+                        ></polygon>
+                    </svg>
+                </a>
+            </nav>
+            <span class="contentHeader__logo"
+                asideAffected
+            >
+                Jagaimo-da!
+            </span>
+            <div class="tools">
+                <button class="tools__btn --settings">
+                    <title>
+                        Settings
+                    </title>
+                    <svg class="tools__graphic"
+                        fill="#000000"
+                        width="800px"
+                        height="800px"
+                        viewBox="0 0 319.634 319.635"
+                    >
+                        <path d="M318.765,9.888c-0.063-5.479-4.521-9.888-10-9.888H10.83c-5.523,0-10,4.478-10,10v55c0,5.522,4.477,10,10,10h22.596c3.039,0,5.912-1.381,7.809-3.753L58.232,50h71.592v259.635c0,5.521,4.477,10,10,10h40c5.521,0,10-4.479,10-10V50.001h71.514l17.08,21.263c1.898,2.363,4.769,3.737,7.799,3.737h22.588c2.66,0,5.212-1.061,7.089-2.946c1.877-1.885,2.926-4.441,2.911-7.102L318.765,9.888z"
+                        />
+                    </svg>
+                </button>
+                <button class="tools__btn --episodes">
+                    Episodes
+                </button>
+            </div>
+        </header>
+        <article class="contentMain transitionAside"
+            asideAffected
+        >
+            <a class="episodePreview --prev">
+                <span class="episodePreview__item --relation --prev"
+                >
+                    Previous Episode
+                </span>
+                <span class="episodePreview__item --dash --prev"
+                ></span>
+                <span class="episodePreview__item --episodeTitle --prev"
+                ></span>
+            </a>
+            <section class="episodeCurrent">
+                <h1 class="episodeCurrent__header episodeHeader heading-reset">
+                    <hgroup class="episodeHeader__item --novel">
+                        <span class="episodeHeader__item --novelTitle"
+                        ></span>
+                        <span class="episodeHeader__item --novelAuthor"
+                        ></span>
+                    </hgroup>
+                    <div class="episodeHeader__item --chapterTitle"
+                    ></div>
+                </h1>
+                <div class="episodeCurrent__adjacentNav --head">
+                    <a class="adjacentNav__link --prev">
+                        Previous
+                    </a>
+                    <a class="adjacentNav__link --next">
+                        Next
+                    </a>
+                </div>
+                <div class="episodeCurrent__indexNumber"
+                ></div>
+                <div class="episodeCurrent__episodeTitle"
+                ></div>
+                <div class="episodeCurrent__linePartHolder --preface"
+                ></div>
+                <main class="episodeCurrent__linePartHolder --honbun"
+                ></main>
+                <footer class="episodeCurrent__linePartHolder --afterword"
+                ></footer>
+                <div class="episodeCurrent__adjacentNav --tail">
+                    <a class="adjacentNav__link --prev">
+                        Previous
+                    </a>
+                    <a class="adjacentNav__link --next">
+                        Next
+                    </a>
+                </div>
+            </section>
+            <a class="episodePreview --next">
+                <span class="episodePreview__item --relation --next">
+                    Next Episode
+                </span>
+                <span class="episodePreview__item --episodeTitle --next">
+                    C2: I have a feeling in the end you might be lying
+                </span>
+                <svg class="episodePreview__item --arrowGraphic --next"
+                    width="1000"
+                    height="1000"
+                    viewBox="0 0 1000 1000"
+                >
+                    <path d="M522.42,723.09v-514H477.58v514l-228.7-228.7-31.39,32L500,808.86,782.51,526.35l-32-32ZM500,955.16c-61.66,0-121.08-11.77-177.13-35.32a466.15,466.15,0,0,1-77.35-42A460.59,460.59,0,0,1,122.2,754.48a445.47,445.47,0,0,1-41.48-77.35C56.61,621.08,44.84,561.66,44.84,500c0-61.1,11.77-120.52,35.88-176.57a445.47,445.47,0,0,1,41.48-77.35,495.6,495.6,0,0,1,55.49-67.83,495.6,495.6,0,0,1,67.83-55.49,466.15,466.15,0,0,1,77.35-42A454.52,454.52,0,0,1,500,44.84c251.12,0,455.16,204.6,455.16,455.16C955.16,751.12,751.12,955.16,500,955.16ZM500,0C223.65,0,0,224.22,0,500s223.65,500,500,500c275.78,0,500-224.22,500-500S775.78,0,500,0Z"
+                    />
+                </svg>
+            </a>
+        </article>
+        <aside class="contentAside transitionAside"
+            asideAffected
+        >
+            <h1 class="quickOverview heading-reset">
+                <a class="quickOverview__novelTitle"
+                ></a>
+                <p class="quickOverview__author"
+                ></p>
+                <div class="quickOverview__episodeSource">
+                    <span>
+                        <p>Episode raw source:</p>
+                    </span>
+                    <a class="quickOverview__episodeSourceLink"
+                    ></a>
+                </div>
+            </h1>
+            <section class="toc">
+                <h2 class="toc__episodeCount heading-reset">
+                    <h3 class="toc__episodeCountHeader">
+                        Table of Contents
+                    </h3>
+                    <p class="toc__episodeCountActual"
+                    ></p>
+                </h2>
+                <ol class="toc__episodes"
+                ></ol>
+            </section>
+        </aside>
+        <section class="settingsWidget"
+        ></section>
+        <script src="scripts/views/novel-episode.js"
+            type="module"
+        ></script>
+    </body>
+</html>

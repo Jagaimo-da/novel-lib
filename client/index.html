@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Redirecting
+        </title>
+        <base href="./"
+        />
+    </head>
+    <body style="background-color: black;">
+        <!--
+            This index.html is intended to be copied into built/public, and should only redirect to built/public/client/index.html.
+        -->
+        <script>
+            const url = new URL(
+                /* url= */ decodeURI(
+                    /* encodedURI= */ window.location.href
+                )
+            );
+
+            url.searchParams.append(
+                /* name= */ "routeThis",
+                /* value= */ url.pathname
+            );
+
+            const url__search_decoded = decodeURIComponent(
+                /* encodedURIComponent= */ url.search
+            );
+
+            const url__hash_decoded = decodeURIComponent(
+                /* encodedURIComponent= */ url.hash
+            );
+
+            window.location.replace(
+                /* url= */ `./client/index-true.html${url__search_decoded}${url__hash_decoded}`
+            );
+        </script>
+    </body>
+</html>
