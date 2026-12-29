@@ -1,0 +1,25 @@
+{
+    "reference-novelName": "July 1st: I Ate Sōmen.",
+    "alt-novelNames": [],
+    "novel-link": "https://kakuyomu.jp/works/16818792436108166755",
+    "author": "二八　鯉市 (Nihachi Riichi)",
+    "color": "#11579A",
+    "tagline": "I ate sōmen. Summer has started. But what I ate wasn't normal sōmen.",
+    "synopsis": [
+        "\"I'm not eating sōmen until July.\"",
+        "—so wrote the author.",
+        "And recently, on July 1st, the author ate sōmen.",
+        null,
+        "However, the sōmen that the author chose to eat first wasn't normal, plain sōmen...!"
+    ],
+    "uses-chapters": false,
+    "chapters": [
+        {
+            "chapterName": null,
+            "dirName": "no-chapters",
+            "episode-order": [
+                "ep-sōmen"
+            ]
+        }
+    ]
+}

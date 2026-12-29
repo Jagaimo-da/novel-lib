@@ -1,0 +1,25 @@
+{
+    "reference-novelName": {
+        "raw": "７月１日、素麺を解禁した。",
+        "tl": "July 1st: I Ate Sōmen."
+    },
+    "alt-novelNames": [],
+    "author": {
+        "raw": "二八　鯉市",
+        "tl": "Nihachi Riichi"
+    },
+    "tagline": {
+        "raw": "素麺を解禁した。夏が始まった。だが、ノーマル素麺ではなかった。",
+        "tl": "I ate sōmen. Summer has started. But what I ate wasn't normal sōmen."
+    },
+    "uses-chapters": false,
+    "chapters": [
+        {
+            "chapterName": null,
+            "dirName": "no-chapters",
+            "episode-order": [
+                "ep-sōmen"
+            ]
+        }
+    ]
+}

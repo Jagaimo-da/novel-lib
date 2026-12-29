@@ -1,0 +1,62 @@
+{
+    "reference-novelName": {
+        "raw": "隣に越してきたクールさんの世話を焼いたら、実は甘えたがりな彼女との甘々な半同棲生活が始まった",
+        "tl": "Sweet Days of Pseudo-Cohabitation with the Cool Girl Who Moved in Next Door, Who Actually Wants to Be Spoiled"
+    },
+    "alt-novelNames": [
+        "Tonari ni koshitekita Cool-san no sewa wo yaitara, jitsu wa amaetagari na kanojo to no amaama na handousei seikatsu ga hajimatta"
+    ],
+    "author": {
+        "raw": "バランスやじろべー",
+        "tl": "Balance Yajirobē"
+    },
+    "tagline": {
+        "raw": "【正統派の甘々ラブコメ】徐々に距離が近づいていく、心優しい二人の恋物語",
+        "tl": "【An orthodox, sweet rom-com】A love story about two gentle souls, closing the distance little by little."
+    },
+    "uses-chapters": true,
+    "chapters": [
+        {
+            "chapterName": {
+                "raw": "第一章中編　少しぎこちない半同棲生活の始まり",
+                "tl": "Chapter 1, Middle Part: Start of a Slightly Awkward, Pseudo-Cohabitation Life"
+            },
+            "dirName": "ch-gikochinai",
+            "episode-order": []
+        },
+        {
+            "chapterName": {
+                "raw": "第一章前編　世話焼き男子とクール女子",
+                "tl": "Chapter 1, First Part: An Overly Helpful Boy, and a Cool Girl"
+            },
+            "dirName": "ch-sewayaki-danshi",
+            "episode-order": [
+                "ep-nanpasareta",
+                "ep-shiotaiou",
+                "ep-tennyuushitekita",
+                "ep-asa-no-surechigai",
+                "ep-hikkoshitekita"
+            ]
+        },
+        {
+            "chapterName": {
+                "raw": "プロローグ",
+                "tl": "Prologue"
+            },
+            "dirName": "ch-prologue",
+            "episode-order": [
+                "ep-prologue"
+            ]
+        },
+        {
+            "chapterName": {
+                "raw": "登場人物",
+                "tl": "Characters in the Story"
+            },
+            "dirName": "ch-toujou-jinbutsu",
+            "episode-order": [
+                "ep-toujou-jinbutsu"
+            ]
+        }
+    ]
+}
